@@ -1,0 +1,12 @@
+{
+  "validos": [
+    {"caso": "cliente_argentina", "nombre": "Tomas", "apellido": "Manduca", "codigo_postal": "1425", "productos": ["Sauce Labs Backpack", "Sauce Labs Bike Light"]},
+    {"caso": "cliente_con_acentos", "nombre": "María", "apellido": "Pérez", "codigo_postal": "5000", "productos": ["Sauce Labs Onesie"]},
+    {"caso": "tres_productos", "nombre": "Lucas", "apellido": "Gómez", "codigo_postal": "B1900", "productos": ["Sauce Labs Fleece Jacket", "Sauce Labs Bolt T-Shirt", "Sauce Labs Onesie"]}
+  ],
+  "invalidos": [
+    {"caso": "sin_nombre", "nombre": "", "apellido": "Manduca", "codigo_postal": "1425", "mensaje_esperado": "Error: First Name is required"},
+    {"caso": "sin_apellido", "nombre": "Tomas", "apellido": "", "codigo_postal": "1425", "mensaje_esperado": "Error: Last Name is required"},
+    {"caso": "sin_codigo_postal", "nombre": "Tomas", "apellido": "Manduca", "codigo_postal": "", "mensaje_esperado": "Error: Postal Code is required"}
+  ]
+}
