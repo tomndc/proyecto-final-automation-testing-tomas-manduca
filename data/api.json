@@ -1,0 +1,8 @@
+{
+  "posts_nuevos": [
+    {"caso": "post_simple", "title": "Primer post de prueba", "body": "Contenido del post", "userId": 1},
+    {"caso": "post_otro_usuario", "title": "Post de otro usuario", "body": "Texto distinto", "userId": 5},
+    {"caso": "post_con_caracteres_especiales", "title": "Título con ñ y acentos", "body": "¿Qué tal? ¡Funciona!", "userId": 3}
+  ],
+  "usuarios_con_posts": [1, 2, 3]
+}
