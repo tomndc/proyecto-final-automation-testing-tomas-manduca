@@ -59,28 +59,28 @@ La lógica de interacción con la página vive en `pages/` y los tests solo llam
 
 ### UI (SauceDemo)
 
-| Archivo | Qué valida | Datos |
-|---|---|---|
-| `test_login.py` | Login exitoso con `standard_user` y `problem_user` | `login.csv` |
-| `test_login.py` | Login negativo: usuario bloqueado, contraseña incorrecta, usuario inexistente, campos vacíos | `login.csv` |
-| `test_login.py` | Logout y vuelta al formulario de login | - |
-| `test_inventario.py` | El catálogo muestra 6 productos sin repetidos | - |
-| `test_inventario.py` | Orden por precio y por nombre (ascendente y descendente) | parametrizado |
-| `test_carrito.py` | Agregar y quitar productos, contador del carrito, contenido del carrito | - |
-| `test_checkout.py` | Compra completa: carrito, datos, resumen (subtotal y total) y confirmación | `checkout.json` |
-| `test_checkout.py` | Checkout negativo: nombre, apellido o código postal vacío | `checkout.json` |
+| Archivo              | Qué valida                                                                                   | Datos           |
+| -------------------- | -------------------------------------------------------------------------------------------- | --------------- |
+| `test_login.py`      | Login exitoso con `standard_user` y `problem_user`                                           | `login.csv`     |
+| `test_login.py`      | Login negativo: usuario bloqueado, contraseña incorrecta, usuario inexistente, campos vacíos | `login.csv`     |
+| `test_login.py`      | Logout y vuelta al formulario de login                                                       | -               |
+| `test_inventario.py` | El catálogo muestra 6 productos sin repetidos                                                | -               |
+| `test_inventario.py` | Orden por precio y por nombre (ascendente y descendente)                                     | parametrizado   |
+| `test_carrito.py`    | Agregar y quitar productos, contador del carrito, contenido del carrito                      | -               |
+| `test_checkout.py`   | Compra completa: carrito, datos, resumen (subtotal y total) y confirmación                   | `checkout.json` |
+| `test_checkout.py`   | Checkout negativo: nombre, apellido o código postal vacío                                    | `checkout.json` |
 
 ### API (JSONPlaceholder)
 
-| Test | Método | Qué valida |
-|---|---|---|
-| `test_obtener_post_existente` | GET | Código 200, header JSON y estructura del post |
-| `test_listar_usuarios` | GET | 10 usuarios con los campos esperados |
-| `test_obtener_post_inexistente_devuelve_404` | GET | Código 404 y cuerpo vacío |
-| `test_crear_post` | POST | Código 201 y datos devueltos (3 casos desde `api.json`) |
-| `test_actualizar_post` | PUT | Código 200 y título modificado |
-| `test_eliminar_post` | DELETE | Código 200 y cuerpo vacío |
-| `test_filtrar_posts_por_usuario` | GET | Todos los posts devueltos pertenecen al usuario filtrado |
+| Test                                                | Método   | Qué valida                                                                                    |
+| --------------------------------------------------- | -------- | --------------------------------------------------------------------------------------------- |
+| `test_obtener_post_existente`                       | GET      | Código 200, header JSON y estructura del post                                                 |
+| `test_listar_usuarios`                              | GET      | 10 usuarios con los campos esperados                                                          |
+| `test_obtener_post_inexistente_devuelve_404`        | GET      | Código 404 y cuerpo vacío                                                                     |
+| `test_crear_post`                                   | POST     | Código 201 y datos devueltos (3 casos desde `api.json`)                                       |
+| `test_actualizar_post`                              | PUT      | Código 200 y título modificado                                                                |
+| `test_eliminar_post`                                | DELETE   | Código 200 y cuerpo vacío                                                                     |
+| `test_filtrar_posts_por_usuario`                    | GET      | Todos los posts devueltos pertenecen al usuario filtrado                                      |
 | `test_flujo_encadenado_usuario_posts_y_comentarios` | GET/POST | Usuario → sus posts → comentarios del primer post → creación de un post con el id del usuario |
 
 ## Instalación
@@ -156,7 +156,3 @@ Cada test de UI abre su propio navegador en modo incógnito y hace su propio log
 ## Flujo de trabajo con Git
 
 El desarrollo se hizo con ramas por funcionalidad (`feature/...`) que luego se fusionaron a `main`.
-
-## Autor
-
-Tomás Manduca
